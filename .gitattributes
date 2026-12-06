@@ -1,0 +1,2 @@
+# Keep the original r45 source bytes unchanged.
+src/** -text

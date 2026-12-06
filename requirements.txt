@@ -1,0 +1,29 @@
+# UI
+customtkinter>=5.2
+
+# Audio
+sounddevice>=0.5
+numpy>=1.26
+
+# Input / Clipboard
+pyperclip>=1.8
+pyautogui>=0.9
+
+# Network (online fallback)
+requests>=2.31
+edge-tts==7.2.7
+
+# 阿里云百炼 DashScope（在线识别供应商之一，流式 ASR）
+dashscope>=1.20
+
+# Windows integration
+pywin32>=306
+
+# Image (icons)
+Pillow>=10.0
+
+# Local ASR: faster-whisper (no torch needed, uses onnxruntime + ctranslate2)
+faster-whisper>=1.1
+
+# 同音纠错（记忆规则按拼音命中同音字）
+pypinyin>=0.51

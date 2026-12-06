@@ -1,0 +1,29 @@
+# Writable user data and credentials
+/config/
+/logs/
+/recordings/
+/.env
+/.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Build, model and platform outputs
+/build/
+/dist/
+/release/
+/models/
+/venv/
+/.venv/
+__pycache__/
+*.pyc
+*.pyd
+*.exe
+*.dll
+*.apk
+*.zip
+*.bin
+*.gguf
+*.onnx
+*.safetensors
